@@ -1,0 +1,17 @@
+# Compiled executables (rebuilt with `make`)
+process_creation
+output_program
+simple_program
+
+# Object files and build output
+*.o
+*.out
+*.a
+*.so
+
+# Editor / OS files
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
