@@ -1,4 +1,4 @@
-CSE233 - OPERATING SYSTEMS
+
 ASSIGNMENT 2 - ANSWERS
 Topic: Basic forks and C Style Development
 
